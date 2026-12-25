@@ -115,6 +115,14 @@ PID     : 300
 Process : python
 ```
 
+## Running Tests
+
+The core analysis components have unit tests that run without a VM, dump file, or Volatility installation:
+
+```bash
+python -m unittest discover -v
+```
+
 ## Sample Report
 
 Generated reports are stored in the `reports/` directory.
